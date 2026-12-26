@@ -1,0 +1,74 @@
+# ==========================================
+# GHOSTTY - GRAPHITE EDITION
+# ==========================================
+
+# FONT
+font-family = JetBrainsMono Nerd Font
+font-size = 16
+font-thicken = true
+font-feature = -calt, -liga
+
+# BACKGROUND & TEXT
+background = #202124
+foreground = #E0E0E0
+background-opacity = 0.95
+background-blur = true
+
+# SELECTION
+selection-background = #41434A
+selection-foreground = #FFFFFF
+
+# CURSOR
+cursor-style = bar
+cursor-style-blink = true
+cursor-color = #C6A0F6
+
+
+# COLOR PALETTE
+palette = 0=#282A2E
+palette = 1=#F38BA8
+palette = 2=#A6E3A1
+palette = 3=#F9E2AF
+palette = 4=#89B4FA
+palette = 5=#C6A0F6
+palette = 6=#94E2D5
+palette = 7=#BAC2DE
+palette = 8=#585B70
+palette = 9=#F38BA8
+palette = 10=#A6E3A1
+palette = 11=#F9E2AF
+palette = 12=#89B4FA
+palette = 13=#C6A0F6
+palette = 14=#94E2D5
+palette = 15=#FFFFFF
+
+# WINDOW
+adjust-cell-height = 10%
+window-padding-x = 10
+window-padding-y = 8
+window-padding-balance = true
+window-decoration = true
+window-theme = dark
+window-vsync = true
+
+# SHELL
+shell-integration-features = no-cursor
+
+# PERFORMANCE / SCROLLBACK
+scrollback-limit = 10000
+resize-overlay = never
+
+# MOUSE
+mouse-hide-while-typing = true
+
+# CLIPBOARD
+copy-on-select = clipboard
+clipboard-read = allow
+clipboard-write = allow
+
+# BEHAVIOR
+confirm-close-surface = false
+
+cursor-style-blink = false
+custom-shader = ~/.config/ghostty/glide.glsl
+custom-shader-animation = true
