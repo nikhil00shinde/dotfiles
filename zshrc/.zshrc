@@ -52,7 +52,14 @@ alias ls="eza --icons=always --color=always"
 alias la="eza -a --icons=always --color=always"
 alias ll="eza -lah --icons=always --color=always --group-directories-first"
 alias lt="eza --tree --level=1 -a --icons=always --color=always"
-
+alias coding="code ~/leetcode-problem/practice-problem-tracker/"
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+. "$HOME/.atuin/bin/env"
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/var/home/nikhil/.lmstudio/bin"
+# End of LM Studio CLI section
+
