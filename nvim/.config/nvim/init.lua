@@ -38,3 +38,10 @@ require "autocmds"
 vim.schedule(function()
   require "mappings"
 end)
+
+-- Calm, steady cursor: block in normal mode, thin bar when typing
+vim.opt.guicursor = "n-v-c-sm:block,i-ci-ve:ver25,r-cr-o:hor20"
+-- Keep 8 lines visible above and below the cursor
+vim.opt.scrolloff = 8
+-- Scroll long wrapped lines one screen line at a time (needs nvim 0.10+)
+vim.opt.smoothscroll = true
