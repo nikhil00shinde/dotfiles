@@ -72,3 +72,7 @@ confirm-close-surface = false
 cursor-style-blink = false
 custom-shader = ~/.config/ghostty/glide.glsl
 custom-shader-animation = true
+
+
+gtk-titlebar = true
+window-decoration = true
